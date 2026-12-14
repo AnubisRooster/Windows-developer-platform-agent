@@ -1,7 +1,7 @@
-# Graph Report - Windows-developer-platform-agent  (2026-12-07)
+# Graph Report - Windows-developer-platform-agent  (2026-12-14)
 
 ## Corpus Check
-- 159 files · ~197,424 words
+- 159 files · ~197,495 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 4, .example 2, .log 1)
 
